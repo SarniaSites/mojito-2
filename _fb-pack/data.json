@@ -1,0 +1,385 @@
+{
+  "meta": {
+    "pageUrl": "https://www.facebook.com/mojito.gg",
+    "collectedAt": "2026-12-17T11:31:36.891Z",
+    "tool": "FB Site Grabber 2.0.0",
+    "options": {
+      "maxPosts": 40,
+      "maxPhotos": 40,
+      "hiRes": true,
+      "reviews": true,
+      "ship": true,
+      "build": false
+    }
+  },
+  "notes": null,
+  "header": {
+    "cover": "https://scontent-lhr11-1.xx.fbcdn.net/v/t39.30808-6/898711273_1750116953783873_2980692762296475047_n.avif?stp=dst-jpg_tt6&cstp=mx1344x768&ctp=s1344x768&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=SULaiTfUrYEQ7kNvwHST5qO&_nc_oc=Adp-l4Bcr-XNqiC8bG6p5HiyBiPxUL8PVCFq2wA7O_o8zCPRCy5hiGiJ5bV1ksKrtaI&_nc_zt=23&_nc_ht=scontent-lhr11-1.xx&_nc_gid=9ayfXKDiFeD9DIfRzBiYew&_nc_ss=7b3a8&oh=00_AQVrZK_WIRyK6s3leC1n11cv0aTMyNPWrJkzIWsTnjs7Ow&oe=6B299E0D",
+    "coverHref": "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+    "loginWall": false,
+    "name": "Mojito - Guernsey",
+    "ogDescription": "",
+    "ogImage": "",
+    "ogTitle": "",
+    "pfp": "https://scontent-lhr11-1.xx.fbcdn.net/v/t39.30808-1/703434180_1580879647374272_3457031664202010124_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1024&ctp=s480x480&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=6UZsH9_CTHQQ7kNvwEg05go&_nc_oc=Adoa8XIsSWUBHcuWOK0PiRnp4UNaWBj_eIEfGYrGT0sT3KCLn6uKC8SP73HIm7ert6s&_nc_zt=24&_nc_ht=scontent-lhr11-1.xx&_nc_gid=9ayfXKDiFeD9DIfRzBiYew&_nc_ss=7b3a8&oh=00_AQULq8EwEkyqpyiCU2dGCTsC4hPdyZqCrATyikOdKQVYMA&oe=6B29977A",
+    "pfpHref": "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908",
+    "text": "Mojito - Guernsey\n1.8K followers • 52 following\nSearch this Page\nA vibrant 80's Miami themed Cocktail Bar located in Guernsey, Channel Islands\nCocktail bar\n\n· ££",
+    "url": "https://www.facebook.com/mojito.gg"
+  },
+  "intro": {
+    "links": [
+      "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+      "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908&__tn__=%3C",
+      "https://www.facebook.com/mojito.gg/followers/",
+      "https://www.facebook.com/mojito.gg/following/",
+      "https://www.facebook.com/mojito.gg/",
+      "https://www.facebook.com/mojito.gg/about",
+      "https://www.facebook.com/mojito.gg/reels_tab",
+      "https://www.facebook.com/mojito.gg/photos",
+      "https://www.facebook.com/mojito.gg/followers",
+      "https://www.facebook.com/mojito.gg",
+      "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.bing.com%2Fmaps%2Fdefault.aspx%3Fv%3D2%26pc%3DFACEBK%26mid%3D8100%26where1%3D49.453275022101%252C%2520-2.5355785645571%26FORM%3DFBKPL1%26name%3DAlbert%2520House%252C%2520South%2520Esplanade%252C%2520St%2520Peter%2520Port%252C%2520Guernsey%252C%2520Guernsey%252C%2520GY1%25201AJ%26mkt%3Den-GB%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFhTHpsVEltUzVFSUhuWERpc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH3l7vU3xHpmDy602sUoQqJz84Y7_ecS6PSugkv6Hmu2_WCv3FCo38RhStaKJ_aem_Q9ZU9JgemYJ4GVbQHD2qKg&h=AUCTS9NFjbJmVuVZQ10dAymECjGqbvQZhlRg9wcGcZGteSxL25MihK0H6kx97ZZ_2kKaD79IOYKV1oqNeeyK853hVD6KaUftfNiNK3O7IfwFX9lPf_MIkB3xq23u5tvb8Owq5lT-wA",
+      "https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.mojito.gg%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFhTHpsVEltUzVFSUhuWERpc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH9j85d4Z8Is4o6i6fCquOzPY2BY53LZSDxjMxA_exegpQHX_WTZdVDZ4yupS_aem_0-1K9818r7JsqHcj-2xMvg&h=AUCwLlff5xX4Ha7VW9q_xjMhwWtn0U_VWWABLYJqjkgntIcdFFEw18OTXNk5V0LE2XiM4q8kYW6yq6wBry1E3AWZDXMaFlfniHlMHCrXd9zb9da8Itv2WH8429KdEDkKHo39hmIVlg",
+      "mailto:info@mojito.gg",
+      "https://www.facebook.com/mojito.gg/photos",
+      "https://www.facebook.com/mojito.gg/photos",
+      "https://www.facebook.com/photo/?fbid=1727882209340681&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1580879644040939&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1557677853027785&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1499244615537776&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1483360707126167&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1483360667126171&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1483360627126175&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1483360583792846&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1466116362183935&set=pb.100063567561441.-2207520000",
+      "https://www.facebook.com/legal/terms/information_about_page_insights_data",
+      "https://www.facebook.com/privacy/policy/?entry_point=comet_dropdown",
+      "https://www.facebook.com/policies?ref=pf",
+      "https://www.facebook.com/business/",
+      "https://www.facebook.com/help/568137493302217",
+      "https://www.facebook.com/policies/cookies/"
+    ],
+    "text": "Details\n100% recommend (21 reviews)\n££\nClosed now\nAlbert House, South Esplanade, St Peter Port, Guernsey, Guernsey, GY1 1AJ\nLinks\nmojito.gg\nContact info\n+44 1481 727444\ninfo@mojito.gg\nPhotos\n\nFeatured\nMojito - Guernsey\nMojito - Guernsey\n\nEverybody's favourite shot here at Mojito 👀\n\nOur 4 for £15 offer is back for 2026 🙌"
+  },
+  "about": [
+    {
+      "section": "About",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+        "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908&__tn__=%3C",
+        "https://www.facebook.com/mojito.gg/followers/",
+        "https://www.facebook.com/mojito.gg/following/",
+        "https://www.facebook.com/mojito.gg/",
+        "https://www.facebook.com/mojito.gg/about",
+        "https://www.facebook.com/mojito.gg/reels_tab",
+        "https://www.facebook.com/mojito.gg/photos",
+        "https://www.facebook.com/mojito.gg/followers",
+        "https://www.facebook.com/mojito.gg",
+        "https://www.facebook.com/mojito.gg/directory_intro",
+        "https://www.facebook.com/mojito.gg/directory_category",
+        "https://www.facebook.com/mojito.gg/directory_basic_info",
+        "https://www.facebook.com/mojito.gg/directory_links",
+        "https://www.facebook.com/mojito.gg/directory_contact_info",
+        "https://www.facebook.com/mojito.gg/directory_privacy_and_legal_info"
+      ],
+      "text": "Bio\nA vibrant 80's Miami themed Cocktail Bar located in Guernsey, Channel Islands",
+      "url": "https://www.facebook.com/mojito.gg/about"
+    },
+    {
+      "section": "Category",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+        "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908&__tn__=%3C",
+        "https://www.facebook.com/mojito.gg/followers/",
+        "https://www.facebook.com/mojito.gg/following/",
+        "https://www.facebook.com/mojito.gg/",
+        "https://www.facebook.com/mojito.gg/about",
+        "https://www.facebook.com/mojito.gg/reels_tab",
+        "https://www.facebook.com/mojito.gg/photos",
+        "https://www.facebook.com/mojito.gg/followers",
+        "https://www.facebook.com/mojito.gg",
+        "https://www.facebook.com/mojito.gg/directory_intro",
+        "https://www.facebook.com/mojito.gg/directory_category",
+        "https://www.facebook.com/mojito.gg/directory_basic_info",
+        "https://www.facebook.com/mojito.gg/directory_links",
+        "https://www.facebook.com/mojito.gg/directory_contact_info",
+        "https://www.facebook.com/mojito.gg/directory_privacy_and_legal_info"
+      ],
+      "text": "Mojito - Guernsey\n1.8K followers • 52 following\nSearch this Page\nA vibrant 80's Miami themed Cocktail Bar located in Guernsey, Channel Islands\nCocktail bar\n\n · ££\nMore\nAll\nAbout\nReels\nPhotos\nFollowers\nMore\nAbout\nIntro\nCategory\nDetails\nLinks\nContact info\nPrivacy and legal info\nCategory\nCocktail bar",
+      "url": "https://www.facebook.com/mojito.gg/directory_category"
+    },
+    {
+      "section": "Details",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+        "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908&__tn__=%3C",
+        "https://www.facebook.com/mojito.gg/followers/",
+        "https://www.facebook.com/mojito.gg/following/",
+        "https://www.facebook.com/mojito.gg/",
+        "https://www.facebook.com/mojito.gg/about",
+        "https://www.facebook.com/mojito.gg/reels_tab",
+        "https://www.facebook.com/mojito.gg/photos",
+        "https://www.facebook.com/mojito.gg/followers",
+        "https://www.facebook.com/mojito.gg",
+        "https://www.facebook.com/mojito.gg/directory_intro",
+        "https://www.facebook.com/mojito.gg/directory_category",
+        "https://www.facebook.com/mojito.gg/directory_basic_info",
+        "https://www.facebook.com/mojito.gg/directory_links",
+        "https://www.facebook.com/mojito.gg/directory_contact_info",
+        "https://www.facebook.com/mojito.gg/directory_privacy_and_legal_info"
+      ],
+      "text": "Rating and reviews\n100% recommend (21 reviews)\nPrice range\n££\nPrice\nAddress\nAlbert House, South Esplanade, St Peter Port, Guernsey, Guernsey, GY1 1AJ\nAddress\nHours\nClosed now\nHours",
+      "url": "https://www.facebook.com/mojito.gg/directory_basic_info"
+    },
+    {
+      "section": "Links",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+        "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908&__tn__=%3C",
+        "https://www.facebook.com/mojito.gg/followers/",
+        "https://www.facebook.com/mojito.gg/following/",
+        "https://www.facebook.com/mojito.gg/",
+        "https://www.facebook.com/mojito.gg/about",
+        "https://www.facebook.com/mojito.gg/reels_tab",
+        "https://www.facebook.com/mojito.gg/photos",
+        "https://www.facebook.com/mojito.gg/followers",
+        "https://www.facebook.com/mojito.gg",
+        "https://www.facebook.com/mojito.gg/directory_intro",
+        "https://www.facebook.com/mojito.gg/directory_category",
+        "https://www.facebook.com/mojito.gg/directory_basic_info",
+        "https://www.facebook.com/mojito.gg/directory_links",
+        "https://www.facebook.com/mojito.gg/directory_contact_info",
+        "https://www.facebook.com/mojito.gg/directory_privacy_and_legal_info"
+      ],
+      "text": "Links\nmojito.gg\nWebsite",
+      "url": "https://www.facebook.com/mojito.gg/directory_links"
+    },
+    {
+      "section": "Contact info",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242",
+        "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908&__tn__=%3C",
+        "https://www.facebook.com/mojito.gg/followers/",
+        "https://www.facebook.com/mojito.gg/following/",
+        "https://www.facebook.com/mojito.gg/",
+        "https://www.facebook.com/mojito.gg/about",
+        "https://www.facebook.com/mojito.gg/reels_tab",
+        "https://www.facebook.com/mojito.gg/photos",
+        "https://www.facebook.com/mojito.gg/followers",
+        "https://www.facebook.com/mojito.gg",
+        "https://www.facebook.com/mojito.gg/directory_intro",
+        "https://www.facebook.com/mojito.gg/directory_category",
+        "https://www.facebook.com/mojito.gg/directory_basic_info",
+        "https://www.facebook.com/mojito.gg/directory_links",
+        "https://www.facebook.com/mojito.gg/directory_contact_info",
+        "https://www.facebook.com/mojito.gg/directory_privacy_and_legal_info"
+      ],
+      "text": "Phone\n+44 1481 727444\nMobile\nEmail\ninfo@mojito.gg\nEmail address",
+      "url": "https://www.facebook.com/mojito.gg/directory_contact_info"
+    }
+  ],
+  "reviews": {
+    "summary": "100% recommend (21 reviews)\nGarry Minto  recommends Mojito - Guernsey.\n\nThe open mic / Jam night at mojito on Wednesday nights is just lovely. Just a bunch of folk playing songs to each other in a friendly and good humoured atmosphere. The bar staff are fun, the cocktails are lovely and Nick is a kind and musically brilliant host. Cant fault it.\nLive music\nLocal hangout\nHip atmosphere\nFriendly bartenders\nCreative cocktails\nFun atmosphere\n1",
+    "items": [
+      {
+        "text": "The open mic / Jam night at mojito on Wednesday nights is just lovely. Just a bunch of folk playing songs to each other in a friendly and good humoured atmosphere. The bar staff are fun, the cocktails are lovely and Nick is a kind and musically brilliant host. Cant fault it.",
+        "author": "Garry Minto",
+        "recommends": true,
+        "headline": "Garry Minto recommends Mojito - Guernsey."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "text": "Everybody's favourite shot here at Mojito 👀\n\nOur 4 for £15 offer is back for 2026 🙌\n\nHALLOWEEN EVENT DROP\n- MASSIVE MULTI GENRE RESIDENT DJ LINEUP\nFEATURING: Tom Berry Ethan Norman Alice Falla Will Corbin Alex Le Maitre Adam Guille Dana-lee Rihoy Harvey Setters Sol Goddard Tash Ethan Cartlidge Rosie\n- BEST FANCY DRESS PRIZES\n- THEMED COCKTAILS\n\n FREE ENTRY BUT ARRIVE EARLY TO AVOID THE QUEUES\n See less\n\n",
+      "date": "",
+      "permalink": "https://www.facebook.com/mojito.gg/posts/pfbid031R3FfvsMYy7GnUsmUQk3dwpxJCtWiAfBiKh3x9fSnHhTddMevEUVtW5pL99XzjEHl",
+      "hasVideo": true,
+      "imageKeys": [
+        "k2",
+        "k3",
+        "k0"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "key": "k0",
+      "file": "profile.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "profile",
+        "post 1",
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=1580879644040939&set=a.510353394426908"
+    },
+    {
+      "key": "k1",
+      "file": "cover.jpg",
+      "w": 1344,
+      "h": 768,
+      "uses": [
+        "cover",
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=1461562839305954&set=a.510353387760242"
+    },
+    {
+      "key": "k2",
+      "file": "img-001.jpg",
+      "w": 640,
+      "h": 640,
+      "uses": [
+        "post 1"
+      ],
+      "fullSize": false,
+      "source": null
+    },
+    {
+      "key": "k3",
+      "file": "img-002.jpg",
+      "w": 1254,
+      "h": 1254,
+      "uses": [
+        "post 1",
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=1727882209340681&set=a.510353401093574"
+    },
+    {
+      "key": "k4",
+      "file": "img-003.jpg",
+      "w": 1254,
+      "h": 1254,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1557677853027785&set=pb.100063567561441.-2207520000&type=3"
+    },
+    {
+      "key": "k5",
+      "file": "img-004.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1499244615537776&set=pb.100063567561441.-2207520000&type=3"
+    },
+    {
+      "key": "k6",
+      "file": "img-005.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1483360707126167&set=pb.100063567561441.-2207520000&type=3"
+    },
+    {
+      "key": "k7",
+      "file": "img-006.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1483360667126171&set=pb.100063567561441.-2207520000&type=3"
+    },
+    {
+      "key": "k8",
+      "file": "img-007.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1483360627126175&set=pb.100063567561441.-2207520000&type=3"
+    },
+    {
+      "key": "k9",
+      "file": "img-008.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1483360583792846&set=pb.100063567561441.-2207520000&type=3"
+    }
+  ],
+  "contacts": {
+    "phones": [
+      "+44 1481 727444"
+    ],
+    "emails": [
+      "info@mojito.gg"
+    ],
+    "websites": [
+      "https://www.bing.com/maps/default.aspx?v=2&pc=FACEBK&mid=8100&where1=49.453275022101%2C+-2.5355785645571&FORM=FBKPL1&name=Albert+House%2C+South+Esplanade%2C+St+Peter+Port%2C+Guernsey%2C+Guernsey%2C+GY1+1AJ&mkt=en-GB",
+      "http://www.mojito.gg/"
+    ],
+    "socials": []
+  },
+  "palette": {
+    "cover": [
+      {
+        "hex": "#020406",
+        "pct": 54
+      },
+      {
+        "hex": "#032836",
+        "pct": 12
+      },
+      {
+        "hex": "#0387b8",
+        "pct": 5
+      },
+      {
+        "hex": "#f8f9fc",
+        "pct": 5
+      },
+      {
+        "hex": "#034a66",
+        "pct": 5
+      },
+      {
+        "hex": "#474748",
+        "pct": 3
+      }
+    ],
+    "profile": [
+      {
+        "hex": "#e7f9e7",
+        "pct": 48
+      },
+      {
+        "hex": "#e6e896",
+        "pct": 32
+      },
+      {
+        "hex": "#b6ebe6",
+        "pct": 11
+      },
+      {
+        "hex": "#3b4445",
+        "pct": 3
+      },
+      {
+        "hex": "#c8b56b",
+        "pct": 3
+      }
+    ]
+  },
+  "warnings": []
+}
